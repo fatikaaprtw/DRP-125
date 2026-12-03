@@ -1,6 +1,8 @@
+# import library yang dibutuhkan
 import pandas as pd
+from pathlib import Path
 
-df = pd.read_csv("ObesityDataSet_raw_and_data_sinthetic.csv", sep=",")
+df = pd.read_csv(Path("data") / "ObesityDataSet_raw.csv", sep=",")
 
 print(df.shape)
 print(df.head())
@@ -67,17 +69,6 @@ print("CALC:", df["CALC"].str.strip().nunique())
 print("MTRANS:", df["MTRANS"].str.strip().nunique())
 print("NObeyesdad:", df["NObeyesdad"].str.strip().nunique())
 
-# Hapus spasi berlebih
-df["Gender"] = df["Gender"].str.strip()
-df["family_history_with_overweight"] = df["family_history_with_overweight"].str.strip()
-df["FAVC"] = df["FAVC"].str.strip()
-df["CAEC"] = df["CAEC"].str.strip()
-df["SMOKE"] = df["SMOKE"].str.strip()
-df["SCC"] = df["SCC"].str.strip()
-df["CALC"] = df["CALC"].str.strip()
-df["MTRANS"] = df["MTRANS"].str.strip()
-df["NObeyesdad"] = df["NObeyesdad"].str.strip()
-
 # Cek nilai minimum, median, dan maksimum
 print("\nNilai Minimum, Median, Maksimum:")
 print(df[kolom_numerik].describe().T[["min", "50%", "max"]])
@@ -91,9 +82,3 @@ print((df["Height"] <= 0).sum())
 
 print("Jumlah Weight <= 0:")
 print((df["Weight"] <= 0).sum())
-
-# Hapus data duplikat
-df = df.drop_duplicates()
-
-print("\nUkuran data setelah cleansing:")
-print(df.shape)
