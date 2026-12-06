@@ -1,0 +1,11 @@
+age,gender,height,weight,nobeyesdad,family_history_with_overweight
+61.0,Female,1.65,66.0,Normal_Weight,no
+56.0,Male,1.79,90.0,Overweight_Level_II,yes
+55.24625,Male,1.769269,80.491339,Overweight_Level_II,no
+55.137881,Male,1.657221,80.993213,Overweight_Level_II,yes
+55.022494,Male,1.673394,80.400306,Overweight_Level_II,yes
+55.0,Male,1.78,84.0,Overweight_Level_I,yes
+55.0,Male,1.65,80.0,Overweight_Level_II,no
+52.0,Female,1.69,87.0,Obesity_Type_I,yes
+51.0,Female,1.59,50.0,Normal_Weight,yes
+50.832559,Male,1.745528,82.130728,Overweight_Level_II,yes

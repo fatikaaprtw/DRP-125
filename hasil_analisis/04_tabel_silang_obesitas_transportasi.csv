@@ -1,0 +1,8 @@
+nobeyesdad,Automobile,Bike,Motorbike,Public_Transportation,Walking
+Insufficient_Weight,46,0,0,215,6
+Normal_Weight,44,4,6,197,31
+Obesity_Type_I,110,0,3,236,2
+Obesity_Type_II,95,1,0,200,1
+Obesity_Type_III,1,0,0,323,0
+Overweight_Level_I,66,2,1,198,9
+Overweight_Level_II,94,0,1,189,6
